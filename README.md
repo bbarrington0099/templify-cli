@@ -1,4 +1,4 @@
-# My CLI - Custom Project Scaffolder
+# Templify CLI - Custom Project Scaffolder
 
 A powerful, TypeScript-based CLI tool to instantly generate new projects from
 your predefined templates. Supports token replacement, dependency checks,
