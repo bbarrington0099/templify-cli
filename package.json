@@ -1,0 +1,41 @@
+{
+	"name": "templify-cli",
+	"version": "1.0.0",
+	"description": "A custom CLI tool for scaffolding projects from templates",
+	"main": "dist/bin/templifycli.js",
+	"bin": {
+		"templifycli": "dist/bin/templifycli.js"
+	},
+	"type": "module",
+	"scripts": {
+		"build": "tsc",
+		"dev": "ts-node --esm bin/templifycli.ts",
+		"start": "node dist/bin/templifycli.js",
+		"prepare": "npm run build",
+		"test": "echo \"Error: no test specified\" && exit 1"
+	},
+	"keywords": [
+		"cli",
+		"scaffold",
+		"template",
+		"generator"
+	],
+	"author": "bbarrington0099",
+	"license": "MIT",
+	"dependencies": {
+		"chalk": "^5.3.0",
+		"commander": "^12.0.0",
+		"fs-extra": "^11.2.0",
+		"semver": "^7.5.4"
+	},
+	"devDependencies": {
+		"@types/fs-extra": "^11.0.4",
+		"@types/node": "^20.10.5",
+		"@types/semver": "^7.5.7",
+		"ts-node": "^10.9.2",
+		"typescript": "^5.3.3"
+	},
+	"engines": {
+		"node": ">=18.0.0"
+	}
+}

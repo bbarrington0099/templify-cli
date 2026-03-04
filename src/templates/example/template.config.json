@@ -1,0 +1,16 @@
+{
+	"description": "An example template with a basic HTML page and CSS",
+	"replaceTokens": ["index.html", "README.md"],
+	"tokens": {
+		"<projectName>": "projectName"
+	},
+	"dependencies": {
+		"node": ">=18.0.0",
+		"git": ">=2.0.0"
+	},
+	"postCommands": [
+		"echo '🎉 Project created successfully!'",
+		"echo '📁 Project structure generated'"
+	],
+	"postMessage": "🚀 Your project is ready! Open index.html in your browser to see the example.\n💡 This template demonstrates how to use the template.config.json file.\n🔧 Customize it to create your own templates!"
+}

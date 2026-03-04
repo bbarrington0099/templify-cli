@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title><projectName> - My CLI Template</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <header class="hero">
+            <h1><i class="fas fa-rocket"></i> Welcome to <span class="project-name"><projectName></span></h1>
+            <p class="subtitle">Your project has been successfully generated using My CLI</p>
+        </header>
+
+        <main class="content">
+            <section class="card">
+                <h2><i class="fas fa-cogs"></i> About This Template</h2>
+                <p>This is an example template demonstrating the capabilities of the My CLI tool. It includes:</p>
+                <ul>
+                    <li>Token replacement (like <code>&lt;projectName&gt;</code> in this file)</li>
+                    <li>Dependency version checking</li>
+                    <li>Post-creation commands</li>
+                    <li>Custom styling and structure</li>
+                </ul>
+            </section>
+
+            <section class="card">
+                <h2><i class="fas fa-terminal"></i> Template Configuration</h2>
+                <p>This project was generated using a <code>template.config.json</code> file that defines:</p>
+                <div class="code-block">
+                    <pre>{
+  "description": "An example template...",
+  "replaceTokens": ["index.html", "README.md"],
+  "tokens": { "&lt;projectName&gt;": "projectName" },
+  "dependencies": { "node": "&gt;=18.0.0" },
+  "postCommands": ["echo 'Project created!'"],
+  "postMessage": "Your project is ready!"
+}</pre>
+                </div>
+            </section>
+
+            <section class="card">
+                <h2><i class="fas fa-wrench"></i> Next Steps</h2>
+                <p>To customize this template for your own use:</p>
+                <ol>
+                    <li>Create a new template folder with your files</li>
+                    <li>Add a <code>template.config.json</code> file</li>
+                    <li>Use <code>templifycli templates add ./your-template</code></li>
+                    <li>Generate projects with <code>templifycli create &lt;name&gt; --template your-template</code></li>
+                </ol>
+                <div class="tip">
+                    <i class="fas fa-lightbulb"></i>
+                    <strong>Tip:</strong> You can create templates for different project types 
+                    (web apps, mobile apps, APIs, etc.)
+                </div>
+            </section>
+        </main>
+
+        <footer class="footer">
+            <p>Generated with <i class="fas fa-heart"></i> by <strong>My CLI</strong></p>
+            <p class="footer-links">
+                <a href="#"><i class="fab fa-github"></i> GitHub</a> | 
+                <a href="#"><i class="fas fa-book"></i> Documentation</a> | 
+                <a href="#"><i class="fas fa-question-circle"></i> Help</a>
+            </p>
+        </footer>
+    </div>
+</body>
+</html>
